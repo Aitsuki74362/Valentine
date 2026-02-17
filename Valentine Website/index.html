@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Valentine</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Sour+Gummy:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- Floating hearts background -->
+  <div class="heart-container">
+    <div class="heart">&#9829;</div>
+    <div class="heart">&#9829;</div>
+    <div class="heart">&#9829;</div>
+    <div class="heart">&#9829;</div>
+    <div class="heart">&#9829;</div>
+    <div class="heart">&#9829;</div>
+  </div>
+
+  <audio id="myAudio" preload="auto"></audio>
+  <!-- Card container -->
+  <div class="card-valentine">
+    
+
+    <!-- Screen 1: confession -->
+    <div id="screen1">
+      <p class="text-1">Hey Cutie!</p>
+      <img class="boy" id="boy-gif" src="gifs/Blush anime boy .gif" />
+      <p class="text-2">Will You Be My Valentine?</p>
+      <div class="y-button-container">
+        <button class="yes-btn" id="yes-button">Yes &#128150;</button>
+      </div>
+      <div class="n-button-container">
+        <button class="no-btn" id="no-button">No</button>
+      </div>
+    </div>
+
+    <!-- Screen 2: after YES -->
+    <div id="screen2" style="display:none;">
+      <p class="text-1" id="yay-text">Yay! 💖</p>
+      <img class="boy" id="boy-gif-2" src="gifs/yay.jpg" />
+      <button id="see-something">Wanna see something?</button>
+    </div>
+
+    <!-- Screen 3: couple viewer -->
+    <div id="screen3" style="display:none;">
+      <p class="text">Favourites✨</p>
+      <img id="couple" src="gifs/image1.jpg" width="300">
+      <br>
+      <button id="next-couple">Next</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
